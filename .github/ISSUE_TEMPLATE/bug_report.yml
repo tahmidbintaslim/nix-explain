@@ -1,0 +1,24 @@
+name: Parser or CLI bug
+description: Report an incorrect explanation, missing frame, or CLI failure.
+title: "[Bug]: "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Give the nix-explain version, Nix version, and OS.
+    validations:
+      required: true
+  - type: textarea
+    id: trace
+    attributes:
+      label: Redacted trace and command
+      description: Share the shortest example log. Remove secrets, private paths, and repository names before posting.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Actual and expected explanation
+    validations:
+      required: true
