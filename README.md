@@ -95,6 +95,12 @@ Each `tests/fixtures/*.log` file is a real Nix error log, captured from Nix 2.34
 (except `git-untracked-old.log`, which reproduces the message from older Nix versions). `tests/fixtures.rs` checks the rule, fix, and
 user frame for each one. To add a rule, add an entry in `src/rules.rs`, then add a fixture and a test case.
 
+## Docs
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Adding a rule](docs/ADDING_RULES.md)
+- [Output design system](docs/DESIGN.md)
+
 ## License
 
 MIT © tahmidbintaslim
